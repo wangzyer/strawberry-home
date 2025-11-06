@@ -1,0 +1,41 @@
+.home {
+  margin-top: 40px;
+}
+
+.title {
+  background: rgb(121, 242, 157);
+}
+
+.time-show {
+  padding-top: 100px;
+  display: flex;
+  justify-content: center;
+  & > div {
+    font-size: 70px;
+    font-weight: bolder;
+  }
+}
+
+.operator-btn {
+  margin-top: 170px;
+  display: flex;
+  justify-content: center;
+}
+
+.heart-animation {
+  animation: HeartAnimation 1s forwards;
+}
+@keyframes HeartAnimation {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  99% {
+    opacity: 0;
+    transform: scale(100);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10000);
+  }
+}
